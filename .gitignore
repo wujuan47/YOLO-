@@ -1,0 +1,14 @@
+coco_patient_7_1_2/
+**/yolo_ready/
+**/yolo_runs/
+*.pt
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.idea/
+.vscode/
+*.swp
+*.swo
